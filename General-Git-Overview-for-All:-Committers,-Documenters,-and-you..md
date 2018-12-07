@@ -7,10 +7,10 @@
 2. Clone your fork down to your local machine:
    - From your fork click on the __Clone__ button and copy the git URI to your clipboard.
    - Open terminal/shell/powershell/cmd, navigate to your preferred project directory, and `git clone <the URI on your clipboard>`.
+   - Change into the directory with the files you cloned.
 
 3. Before you start working add a pointer to the ISLE repo you forked.
    - From OUR repo click on the __Clone__ button and copy the git _http_ URI to your clipboard.
-   - Change into the directory with the files you cloned.
    - In terminal/shell/powershell/cmd enter `git add remote ISLE <the URI on your clipboard>`.
 
 ### Make certain your `master` is even with ISLE's `master`
