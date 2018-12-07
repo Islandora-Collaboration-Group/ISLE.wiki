@@ -43,7 +43,7 @@
 9. Pushing back to origin will update Github:
    - After your final commit and feel you're ready to PR back to ISLE: `git push origin <name-of-your-branch>`.
    - Visit your forked Github repo and switch branches to your new branch.
-   - Select "Create Pull Request" and tell Github, if it isn't already, to compare against remote branches. Select ISLE Master first, then your repo and branch.
+   - Select "New pull request" (top-left) and tell Github, if it isn't already, to compare against remote branches. Select ISLE Master first, then your repo and branch.
 
 10. Create the PR and send it:
     - Enter a description of what your commits do in sum total.
