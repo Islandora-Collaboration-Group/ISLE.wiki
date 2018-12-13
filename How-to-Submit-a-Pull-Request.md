@@ -1,4 +1,4 @@
-# How to update the remote origin repo, from a forked repo, using a local clone (Best Practice)
+# How to Submit a Pull Request to remote origin repo, from a forked repo, using a local clone
 
 ## **Overview**: "ISLE-Documentation"
 
