@@ -6,11 +6,6 @@
 * Remote Origin: [https://github.com/Islandora-Collaboration-Group/ISLE-Documentation](https://github.com/Islandora-Collaboration-Group/ISLE-Documentation) 
 * My fork: [https://github.com/dwk2/ISLE-Documentation](https://github.com/dwk2/ISLE-Documentation)
 * Create a local clone (laptop): `git clone [https://github.com/dwk2/ISLE-Documentation.git](https://github.com/dwk2/ISLE-Documentation.git)`
-* `git remote -v`
-    * origin  https://github.com/dwk2/ISLE-Documentation.git (fetch)
-    * origin  https://github.com/dwk2/ISLE-Documentation.git (push)
-    * upstream        https://github.com/Islandora-Collaboration-Group/ISLE-Documentation.git (fetch)
-    * upstream        https://github.com/Islandora-Collaboration-Group/ISLE-Documentation.git (push)
 
 ## Workflow
 
@@ -21,6 +16,12 @@
 * `git branch`
 
 * `git checkout master`
+
+* `git remote -v`
+    * origin  https://github.com/dwk2/ISLE-Documentation.git (fetch)
+    * origin  https://github.com/dwk2/ISLE-Documentation.git (push)
+    * upstream        https://github.com/Islandora-Collaboration-Group/ISLE-Documentation.git (fetch)
+    * upstream        https://github.com/Islandora-Collaboration-Group/ISLE-Documentation.git (push)
 
 * `git fetch --all`
     * *Update all of my pointers so git is aware of all the branches both local and in the ISLE-DOC origin*
