@@ -5,7 +5,7 @@
 * *Summary*: when you're working on a topic/bug/fix/enhancement you will want to create a new branch "from master" so you `git branch <helpful name>`, `git checkout <helpful name>` add your work to that branch, then when you want it to go back to your repo `git push origin <helpful name>` so it goes to YOUR repo. Once you do that it should give you a** URL to perform the PR if you're ready**. Note: If you don't push to origin it won't move your local machine branch to origin.
 * Remote Origin: [https://github.com/Islandora-Collaboration-Group/ISLE-Documentation](https://github.com/Islandora-Collaboration-Group/ISLE-Documentation) 
 * My fork: [https://github.com/dwk2/ISLE-Documentation](https://github.com/dwk2/ISLE-Documentation)
-* Create a local clone (laptop): `git clone [https://github.com/dwk2/ISLE-Documentation.git](https://github.com/dwk2/ISLE-Documentation.git)`
+* Create a local clone (laptop): `git clone https://github.com/dwk2/ISLE-Documentation.git`
 
 ## Workflow
 
