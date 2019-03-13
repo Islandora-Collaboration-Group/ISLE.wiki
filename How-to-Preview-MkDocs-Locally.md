@@ -7,8 +7,8 @@ ISLE uses MkDocs to display our git documentation more beautifully. (MkDocs is a
 
 ## Run MkDocs
   * Go to your project folder using a terminal or command prompt (Windows should use Administrator mode)
-    * usage: `cd your_local_path\ISLE-Documentation\`
-    * example: `cd C:\xampp\htdocs\GITHUB\Islandora-Collaboration-Group\ISLE-Documentation\`
+    * usage: `cd your_local_path/ISLE-Documentation/`
+    * example: `cd C:/xampp/htdocs/GITHUB/Islandora-Collaboration-Group/ISLE-Documentation/`
   * `mkdocs serve`
 
 ## Preview with Browser
